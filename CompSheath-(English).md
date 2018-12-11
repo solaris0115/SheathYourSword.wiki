@@ -8,7 +8,7 @@ The information about the basic offset is the same as the [CompWeaponExtention](
 * fullGraphicData
 * sheathOnlyGraphicData
 * drawPosition
-* 4방향 오프셋
+* 4-direction offset
 
 
 ## FullGraphicData
