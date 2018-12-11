@@ -1,7 +1,8 @@
 ## 패치
 만약 여러분의 무기 모드에 호환성을 추가하고 싶다면 아래 폴더 위치에 patch파일을 만들어 주시면 됩니다.  
-주의해야할 점은 **abstract**정의에 **comps**가 있는것이 아닌 각 무기정의에 **comps**태그가 있는지 확인하셔야합니다.
+![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/zxczxcv.png?raw=true)  
 
+주의해야할 점은 **abstract**정의에 **comps**가 있는것이 아닌 각 무기정의에 **comps**태그가 있는지 확인하셔야합니다.
 ### 무기 정의에 comps가 있는 경우
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
