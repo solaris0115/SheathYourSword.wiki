@@ -15,7 +15,7 @@
 			<success>Always</success>
 			<operations>
 				<li Class="PatchOperationAdd">
-					<xpath>Defs/ThingDef[defName="SYS_TwoHandedA"]/comps</xpath>
+					<xpath>Defs/ThingDef[defName="Your weapon defName"]/comps</xpath>
 					<value>
 						<li Class="SYS.CompProperties_WeaponExtention">
 							<northOffset>
