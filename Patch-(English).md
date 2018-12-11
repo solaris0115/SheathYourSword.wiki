@@ -1,8 +1,8 @@
 ## 패치
-If you want to add compatibility to your weapon mod, you can create a patch file in the folder below.  
-It is important to note that **Comps** is present in each weapon definition.  
+If you want to add compatibility to your weapon mod, you can create a patch file in the folder below.
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/zxczxcv.png?raw=true)  
-
+  
+It is important to note that **Comps** is present in each weapon definition.  
 ### If the weapon definition has comps
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
