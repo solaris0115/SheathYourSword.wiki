@@ -19,7 +19,7 @@ For each direction
 `position` will shifted by X, Y, Z from body center.  
 On the left, custom `position` are applied.    
   
-Below is an example based on each direction.
+Below is an example based on each direction.  
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/xxx.png?raw=true)  
 ```xml
 	<southOffset>
