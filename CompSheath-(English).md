@@ -1,9 +1,9 @@
 # CompSheath
 Sheath are a feature not available in RimWorld. This component will allow to draw your weapon house and weapon in the sheath.  
 
-## 기본
-기본적인 오프셋에 대한 정보는 커스텀 무기 포지션과 동일합니다.  
-커스텀 무기집에는 다음과 같은 인자가 있습니다.  
+## Basic
+The information about the basic offset is the same as the [CompWeaponExtention](https://github.com/jhjjgu0115/SheathYourSword/wiki/CompWeaponExtention-(English)).  
+**CompSheath** has the following arguments:  
 
 * fullGraphicData
 * sheathOnlyGraphicData
@@ -11,28 +11,28 @@ Sheath are a feature not available in RimWorld. This component will allow to dra
 * 4방향 오프셋
 
 
-## fullGraphicData
+## FullGraphicData
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/ex1.png?raw=true)  
-`fullGraphicData`은 무기집과 무기가 꽂혀있는 모습의 텍스쳐입니다.  
- 카메라가 바라보는 각도를 고려하여 제작해야합니다.  
+`fullGraphicData` is a texture with a weapon house and a weapon.  
+Make sure that the angle of the camera is taken into consideration.
   
-## sheathOnlyGraphicData
+## SheathOnlyGraphicData
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/ex2.png?raw=true)  
-`sheathOnlyGraphicData`은 무기집만 있을때 모습의 텍스쳐입니다.  
-역시 카메라가 바라보는 각도를 고려하여 제작해야합니다.  
+`sheathOnlyGraphicData` is a texture that looks like a weapon house only.
+You should also consider the camera's angle of view.
   
-## drawPosition
+## DrawPosition
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/SB.png?raw=true)  
-`drawPosition`은 기본적으로 지원하는 offset의 Y값 처리를 담당합니다.  
-side로 할 경우 모든 Y값에 0.039가 더해져 기본적으로 무기집의 택스쳐가 캐릭터 앞에 배치되게 됩니다.  
-back으로 할 경우 남쪽을 쳐다볼때 자동적으로 텍스쳐가 등 뒤에 배치되게 됩니다.  
+`drawPosition` handling the Y value of the offset that is supported by default.  
+**side**, all the Y values are added to the value 0.039, so the weapon's texture is placed in front of the character in all directions.  
+**Back**, the texture will automatically be placed behind pawn back when pawn look at the south.  
 
-## 4방향 오프셋
-이는 커스텀 무기 포지션에서 다루는 오프셋과 동일합니다.  
-무기집은 `equippedAngleOffset`이나 `커스텀 무기 포지션.angle` 값에 영향을 주거나 받지 않습니다.  
+## 4-direction offset
+This is the same offset that is covered in the `CompWeaponExtention`.
+The sheath does not affect or receive the value of `equippedAngleOffset` or `CompWeaponExtention's angle`.
 
 
-## 예시용 양손대검 전체 코드
+## Complete code for example
 ```xml	
 	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
 		<defName>SYS_TwoHanded</defName>
