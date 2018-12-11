@@ -2,11 +2,11 @@
 Basic weapons were only able to rotate around body center.  
 Also, it was hard to express long-length weapons like the two-handed swords.  
 
-`CompWeaponExtention` solve these limitations and allow you to vary the weapon position when pawn are drafted or not.  
+**CompWeaponExtention** solve these limitations and allow you to vary the weapon position when pawn are drafted or not.  
 
 ## Example
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/%EB%B9%84%EA%B5%901.png?raw=true)     
-Image 1 is a two-handed sword with a `CompWeaponExtention`.  
+Image 1 is a two-handed sword with a **CompWeaponExtention**.  
 Image 3 is the position of vanilla.
 
 **CompWeaponExtention** has 2 Field.  
@@ -16,7 +16,7 @@ For each direction
 
 ### Position
 ![](https://github.com/jhjjgu0115/RimStorage/blob/master/SYS/zxcvxcv.png?raw=true)  
-`position` will shifted by X, Y, Z from body center.  
+**position** will shifted by X, Y, Z from body center.  
 On the left, custom `position` are applied.    
   
 Below is an example based on each direction.  
@@ -60,8 +60,8 @@ Conversely, if you want pawn's weapon to go back to pawn when pawn looking south
 You can rotate the angle based on the above `position`.
 It will rotate based on the base image, positive values will rotate clockwise, negative values will rotate counterclockwise.
 
-Note that `equippedAngleOffset` and` angle` are other variables.
-`equippedAngleOffset` This variable is provided as a default,so it calculates the angle when draft and attack.  
+Note that **equippedAngleOffset** and **angle** are other variables.
+**equippedAngleOffset** This variable is provided as a default,so it calculates the angle when draft and attack.  
 
 
 ## Complete code for example
